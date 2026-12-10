@@ -239,14 +239,15 @@ Real, repo-confirmed MCP servers for Korean services, so an agent (Claude, Curso
 
 One data.go.kr account (email signup, no Korean phone) unlocks a large slice of the government data ecosystem. Some agency portals are harder, and KOSIS is confirmed citizenship-gated.
 
-| Service                                                                            | What you get                                                             | 🌐  | 🔑   | 🛂                                                | 💰   | 🤖   |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | --- | ---- | ------------------------------------------------- | ---- | ---- |
-| [Public Data Portal (data.go.kr)](https://www.data.go.kr/en/index.do)              | Gateway to 70,000+ government datasets; issues keys for many agency APIs | EN~ | key  | ✅ English portal, email signup                    | free | MCP  |
-| [MOLIT Real-Estate Prices (실거래가)](https://www.data.go.kr/data/15126469/openapi.do) | Apartment/villa/officetel sale + jeonse/wolse transactions since 2006    | KO  | key  | ✅ inherits data.go.kr account                     | free | MCP  |
-| [KMA Weather API Hub (기상청)](https://apihub.kma.go.kr/)                             | Forecasts, observations, radar, satellite, typhoon, earthquake           | KO  | key  | ⚠️ unverified (KR-only portal)                    | free | REST |
-| [KOSIS Statistics (국가통계포털)](https://kosis.kr/eng/)                                 | Official national statistics, 226 categories, English browse             | EN~ | key  | ❌ Korean phone + citizenship required (confirmed) | free | SDK  |
-| [Seoul Open Data Plaza](https://data.seoul.go.kr)                                  | Seoul municipal data: real-time bus, subway, Wi-Fi, parking              | KO  | key  | ⚠️ unverified                                     | free | REST |
-| [PublicDataReader](https://github.com/WooilJeong/PublicDataReader)                 | Python library wrapping data.go.kr + KOSIS + ECOS (tool, not an API)     | KO  | none | ✅ pip install (key gates still apply)             | free | SDK  |
+| Service                                                                            | What you get                                                             | 🌐  | 🔑   | 🛂                                                | 💰       | 🤖   |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | --- | ---- | ------------------------------------------------- | -------- | ---- |
+| [Public Data Portal (data.go.kr)](https://www.data.go.kr/en/index.do)              | Gateway to 70,000+ government datasets; issues keys for many agency APIs | EN~ | key  | ✅ English portal, email signup                    | free     | MCP  |
+| [MOLIT Real-Estate Prices (실거래가)](https://www.data.go.kr/data/15126469/openapi.do) | Apartment/villa/officetel sale + jeonse/wolse transactions since 2006    | KO  | key  | ✅ inherits data.go.kr account                     | free     | MCP  |
+| [KMA Weather API Hub (기상청)](https://apihub.kma.go.kr/)                             | Forecasts, observations, radar, satellite, typhoon, earthquake           | KO  | key  | ⚠️ unverified (KR-only portal)                    | free     | REST |
+| [KOSIS Statistics (국가통계포털)](https://kosis.kr/eng/)                                 | Official national statistics, 226 categories, English browse             | EN~ | key  | ❌ Korean phone + citizenship required (confirmed) | free     | SDK  |
+| [Seoul Open Data Plaza](https://data.seoul.go.kr)                                  | Seoul municipal data: real-time bus, subway, Wi-Fi, parking              | KO  | key  | ⚠️ unverified                                     | free     | REST |
+| [Bank of Korea Rates SDK](https://github.com/AllRates-Today/bok-exchange-rate)     | Official daily won rate (매매기준율), via the AllRatesToday API               | EN  | key  | ✅ email signup, no Korean phone                   | freemium | SDK  |
+| [PublicDataReader](https://github.com/WooilJeong/PublicDataReader)                 | Python library wrapping data.go.kr + KOSIS + ECOS (tool, not an API)     | KO  | none | ✅ pip install (key gates still apply)             | free     | SDK  |
 
 ---
 
