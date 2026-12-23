@@ -264,6 +264,7 @@ Selling physical goods or building on a Korean storefront. Note the entity wall:
 | [AfterShip (Korea carriers)](https://www.aftership.com/tracking-api)                  | Unified tracking for Korea Post, CJ, Lotte + 1,200 global carriers  | EN  | key   | ✅ self-serve, free tier           | freemium | REST |
 | [SweetTracker / SmartParcel (스마트택배)](https://info.sweettracker.co.kr/apidoc)          | Tracking API across 20+ Korean couriers                             | KO  | key   | ⚠️ unverified (email application) | freemium | REST |
 | [Goodsflow (굿스플로)](https://www.goodsflow.io/api)                                      | Standardized tracking for 20+ domestic + international couriers     | EN~ | key   | ⚠️ partnership, ~2-week setup     | paid     | REST |
+| [Steam Korea Launch Price Check](https://agents.reseorch-ai.com/steam-korea-price)    | Compare Steam launch prices in Korean won, on the web or by MCP     | EN  | none  | ✅ no account or sign-up           | free     | MCP  |
 
 ---
 
